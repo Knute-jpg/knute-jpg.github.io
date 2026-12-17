@@ -15,7 +15,7 @@ a{color:inherit}
 .tagline{background:#fff;max-width:837px;margin:140px auto 0;padding:34px 40px 100px}
 .tagline p{margin:0;font-size:32px;line-height:1.15}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:1100px;margin:0 auto;padding:50px 20px 110px;text-align:center}
-.stat h2{margin:0;color:var(--deep);font-size:23px;letter-spacing:.05em;line-height:1.2;font-weight:700}
+.stat h2{margin:0;color:var(--deep);font-size:23px;letter-spacing:.05em;line-height:1.2;font-weight:700;min-height:2.4em;display:flex;align-items:flex-start;justify-content:center}
 .stat .num{color:var(--navy);font-size:84px;line-height:1.2;margin:14px 0 6px}
 .stat p{margin:0;font-size:16px;padding:0 8px}
 .work{background-size:cover;background-position:center;text-align:center;padding:50px 20px 90px}
